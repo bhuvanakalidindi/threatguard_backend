@@ -78,7 +78,7 @@ public class SecurityConfig {
 
         configuration.setAllowedOrigins(List.of(
                 "http://localhost:5173",
-                "https://threatguardfrontend-production.up.railway.app"
+                "https://threatguard-frontend-mocha.vercel.app/"
         ));
 
         configuration.setAllowedMethods(List.of(

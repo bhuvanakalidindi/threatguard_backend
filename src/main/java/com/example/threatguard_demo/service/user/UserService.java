@@ -69,7 +69,7 @@ public class UserService {
             String token = jwtUtil.generatePasswordResetToken(generatedId);
 
             String resetLink =
-                    "https://threatguardfrontend-production.up.railway.app/reset-password?token=" + token;
+                    "https://threatguard-frontend-mocha.vercel.app/reset-password?token=" + token;
 
             String body =
                     "Hello " + name +
